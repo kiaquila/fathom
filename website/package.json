@@ -4,7 +4,7 @@
   "private": true,
   "description": "Development shell for the Fathom web-art project",
   "engines": {
-    "node": ">=22.18.0"
+    "node": ">=22.19.0"
   },
   "type": "module",
   "overrides": {

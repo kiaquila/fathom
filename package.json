@@ -11,6 +11,6 @@
     "preflight": "npm run check:repository && npm run test:harness && npm run check:project && npm run check:budget"
   },
   "engines": {
-    "node": ">=22.18.0"
+    "node": ">=22.19.0"
   }
 }
